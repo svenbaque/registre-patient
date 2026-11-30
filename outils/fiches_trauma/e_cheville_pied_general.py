@@ -48,7 +48,7 @@ F('t-talus', 'Vissage du col du talus', 'pied', 'Fracture du talus',
   "Décharge 8 à 12 semaines ; surveiller le signe de Hawkins (radiotransparence sous-chondrale à 6-8 semaines : bon signe)",
   "Nécrose du corps du talus | Arthrose sous-talienne ou talo-crurale | Cal vicieux en varus")
 
-F('t-calcaneus', 'Ostéosynthèse du calcanéus', 'pied', 'Fracture du calcanéus',
+F('t-calcaneus', 'Ostéosynthèse du calcanéus par le sinus du tarse', 'pied', 'Fracture du calcanéus',
   "Fracture thalamique déplacée (Sanders II-III), perte de hauteur (angle de Böhler effondré), élargissement",
   "Scanner (coupes de Sanders) | Voie du sinus du tarse (mini-invasive) ou voie latérale étendue | Attendre la fonte de l'œdème (plis cutanés)",
   LATERAL, None,

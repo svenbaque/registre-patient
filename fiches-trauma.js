@@ -1984,7 +1984,7 @@ const FICHES_TRAUMA = [
 },
 {
 "id": "t-calcaneus",
-"titre": "Ostéosynthèse du calcanéus",
+"titre": "Ostéosynthèse du calcanéus par le sinus du tarse",
 "os": "pied",
 "fracture": "Fracture du calcanéus",
 "sections": [
@@ -2159,6 +2159,2202 @@ const FICHES_TRAUMA = [
 {
 "titre": "7. COMPLICATIONS À SURVEILLER",
 "texte": "- Fracture itérative\n- Vis cassée ou impossible à retirer\n- Lésion nerveuse (cicatrice adhérente)"
+}
+]
+},
+{
+"id": "t-vis-branche-pubienne",
+"titre": "Vissage percutané de la branche pubienne",
+"os": "bassin",
+"fracture": "Fracture de l’anneau pelvien",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture de la branche ilio-pubienne (supérieure) participant à l'instabilité de l'anneau\n- Complément antérieur d'une fixation postérieure, sujet âgé (abord limité)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner : vérifier le couloir osseux de la branche (diamètre, courbure)\n- Vis canulée 6,5 à 7,3 mm, rétrograde (depuis le tubercule pubien) ou antérograde (depuis la région supra-acétabulaire)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Scopie en incidences obturatrice-outlet et alaire-inlet pour suivre la broche dans le couloir\n- Petite incision en regard du tubercule pubien controlatéral au cordon spermatique ou au ligament rond, protégés\n- Broche-guide progressant dans la branche, sans pénétrer l'articulation de la hanche (contrôle en incidence obturatrice)\n- Mesure, forage, vis"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui selon la stabilité postérieure"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pénétration articulaire de la hanche\n- Lésion vasculaire (vaisseaux iliaques externes, corona mortis)\n- Mauvaise position, démontage"
+}
+]
+},
+{
+"id": "t-plaques-si-ant",
+"titre": "Plaques sacro-iliaques par voie antérieure",
+"os": "bassin",
+"fracture": "Fracture de l’anneau pelvien",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Disjonction sacro-iliaque irréductible à foyer fermé\n- Couloir de vissage insuffisant (dysmorphie sacrée)\n- Fracture iliaque associée accessible par la même voie"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Voie ilio-inguinale (fenêtre latérale) ou voie antérieure de la sacro-iliaque\n- Deux plaques courtes à angle, une vis dans l'aileron sacré"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision le long de la crête iliaque, désinsertion de l'iliaque en sous-périosté jusqu'à l'articulation\n- Racine L5 à 1,5-2 cm en dedans de l'articulation, sur l'aileron : ne pas la dépasser\n- Réduction par manœuvre sur l'aile (broche de Schanz), davier\n- Deux plaques perpendiculaires, une vis dans le sacre (près de l'articulation), deux dans l'ilium"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines côté atteint"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion de la racine L5\n- Saignement (vaisseaux ilio-lombaires)\n- Lésion du nerf cutané latéral de la cuisse"
+}
+]
+},
+{
+"id": "t-lombo-pelvien",
+"titre": "Fixation lombo-pelvienne (fracture du sacrum instable)",
+"os": "bassin",
+"fracture": "Fracture du sacrum",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture verticale instable du sacrum, fracture en U ou en H (dissociation spino-pelvienne), souvent après chute de grande hauteur\n- Compression radiculaire nécessitant une décompression"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner et IRM\n- Vis pédiculaires L4-L5 et vis iliaques, ± vis sacro-iliaques (montage triangulaire)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral sur billots (thorax et bassin), abdomen libre\n- Appuis protégés (yeux, coudes, genoux)\n- Amplificateur de brillance de profil et de face"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie médiane lombo-sacrée (ou deux voies paramédianes)\n- Vis pédiculaires L4 et L5, vis iliaques depuis l'épine iliaque postéro-supérieure vers le dessus de la grande échancrure ischiatique\n- Réduction de la translation verticale par distraction\n- Tiges reliant le rachis au bassin ; vis sacro-iliaque en complément\n- Décompression des racines sacrées si déficit"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui précoce possible avec ce montage"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection, problèmes cicatriciels (zone sacrée)\n- Saillie des vis iliaques\n- Lésion radiculaire\n- Démontage"
+}
+]
+},
+{
+"id": "t-aile-iliaque",
+"titre": "Ostéosynthèse de l’aile iliaque",
+"os": "bassin",
+"fracture": "Fracture de l’anneau pelvien",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture de l'aile iliaque déplacée (fracture de Duverney)\n- Fracture-luxation en croissant (crescent fracture) de la sacro-iliaque"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Voie le long de la crête iliaque (fenêtre latérale de l'ilio-inguinale) ou postérieure selon le fragment"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision le long de la crête, désinsertion de l'iliaque (face interne) ou des fessiers (face externe)\n- Réduction (davier, broches de Schanz)\n- Vis de traction entre les deux tables, le long de la crête ou au-dessus de l'échancrure\n- Plaque de reconstruction sur la crête ou la ligne arquée"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui selon les lésions associées"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion du nerf cutané latéral de la cuisse\n- Hématome, infection\n- Hernie à travers la paroi (rare)"
+}
+]
+},
+{
+"id": "t-cotyle-colonne-post",
+"titre": "Ostéosynthèse de la colonne postérieure du cotyle",
+"os": "bassin",
+"fracture": "Fracture du cotyle",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture déplacée de la colonne postérieure (avec ou sans paroi postérieure)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies (face, obliques alaire et obturatrice), scanner 3D\n- Voie de Kocher-Langenbeck, plaque de reconstruction"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral (facilite la réduction) ou latéral, genou fléchi et hanche en extension pour détendre le nerf sciatique"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie de Kocher-Langenbeck ; section des pelvi-trochantériens à distance de l'insertion (artère circonflexe médiale)\n- Exposition de la grande échancrure et de l'ischion ; nerf sciatique protégé, pas d'écarteur dans la petite échancrure\n- Réduction par broche de Schanz dans l'ischion et davier à travers la grande échancrure\n- Vis de traction puis plaque de reconstruction de l'ischion au-dessus du cotyle"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 à 12 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion du nerf sciatique\n- Ossifications hétérotopiques\n- Nécrose de la tête\n- Arthrose"
+}
+]
+},
+{
+"id": "t-cotyle-transverse",
+"titre": "Fracture transversale ou en T du cotyle",
+"os": "bassin",
+"fracture": "Fracture du cotyle",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture transversale déplacée, en T, transversale + paroi postérieure"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner 3D\n- Voie selon le déplacement dominant : Kocher-Langenbeck (déplacement postérieur), ilio-inguinale ou Stoppa (antérieur), parfois deux voies"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral ou latéral (voie postérieure), dorsal (voie antérieure)"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction de la colonne la plus déplacée d'abord\n- Davier à travers la grande échancrure (voie postérieure), palpation de la surface quadrilatère\n- Plaque postérieure + vis de colonne antérieure (vis « longue » depuis la face externe) pour fixer l'autre colonne\n- En T : contrôle séparé des deux colonnes"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 à 12 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Réduction imparfaite (arthrose)\n- Lésion du nerf sciatique\n- Vis intra-articulaire\n- Ossifications hétérotopiques"
+}
+]
+},
+{
+"id": "t-cotyle-deux-colonnes",
+"titre": "Fracture des deux colonnes du cotyle",
+"os": "bassin",
+"fracture": "Fracture du cotyle",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture des deux colonnes déplacée (signe de l'éperon) chez le patient capable de rééducation"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner 3D\n- Voie ilio-inguinale ou Stoppa + fenêtre latérale, ± voie postérieure\n- Plaques supra- et infra-pectinéales, vis de colonne postérieure"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction de proche en proche, de la périphérie (aile iliaque) vers l'articulation\n- Fixation de l'aile à l'ilium intact, puis de la colonne antérieure\n- Colonne postérieure réduite par la fenêtre médiale (lame quadrilatère), fixée par vis depuis le bord pelvien\n- Contrôle scopique (obliques alaire et obturatrice)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 10 à 12 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Saignement\n- Lésion du nerf obturateur, du nerf fémoral, des vaisseaux iliaques\n- Arthrose, nécrose"
+}
+]
+},
+{
+"id": "t-cotyle-percutane",
+"titre": "Vissage percutané du cotyle",
+"os": "bassin",
+"fracture": "Fracture du cotyle",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture peu déplacée ou réductible à foyer fermé (colonne antérieure ou postérieure, transversale)\n- Sujet âgé fragile, pour permettre un lever précoce"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner : couloirs osseux de la colonne antérieure et postérieure\n- Vis canulées 6,5 à 7,3 mm"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Scopie en incidences obturatrice, alaire, inlet et outlet\n- Colonne antérieure : vis rétrograde depuis le tubercule pubien ou antérograde\n- Colonne postérieure : vis antérograde depuis le bord pelvien, ou rétrograde depuis l'ischion (décubitus ventral)\n- Aucune spire dans l'articulation (contrôle multi-incidences)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui selon le montage"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Vis intra-articulaire\n- Lésion vasculaire ou nerveuse (vaisseaux iliaques, nerf sciatique)\n- Perte de réduction"
+}
+]
+},
+{
+"id": "t-pth-cotyle",
+"titre": "Prothèse totale de hanche pour fracture du cotyle du sujet âgé",
+"os": "bassin",
+"fracture": "Fracture du cotyle",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture du cotyle du sujet âgé avec impaction du toit (signe de la mouette), lésion de la tête, arthrose préexistante, ostéoporose rendant la reconstruction aléatoire"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner 3D\n- Ostéosynthèse des colonnes (plaque, vis ou anneau de soutien) puis cupule multi-perforée vissée ou double mobilité\n- Prévoir greffe (tête fémorale)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral, appuis pubien et sacré, bassin bien vertical\n- Coussin sous l'aisselle du côté sain\n- Membre opéré libre dans un jersey stérile"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon large dépassant la zone d'incision de 10 cm\n- Champs adhésifs, champ d'incision iodé\n- Housse stérile de l'amplificateur\n- Antibioprophylaxie avant l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Stabilisation des colonnes : plaque de la colonne postérieure (voie postérieure) ou anneau de reconstruction\n- Greffe de l'impaction avec la tête fémorale réséquée\n- Fraisage prudent, cupule press-fit renforcée par des vis\n- Tige fémorale, essais, réduction stable"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui précoce protégé selon la solidité du montage"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Migration de la cupule, descellement\n- Luxation\n- Infection\n- Lésion du nerf sciatique"
+}
+]
+},
+{
+"id": "t-luxation-hanche",
+"titre": "Réduction d’une luxation traumatique de hanche",
+"os": "hanche",
+"fracture": "Luxation de hanche",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Luxation traumatique de hanche (postérieure dans 90 % des cas) : urgence, réduction dans les 6 heures (risque de nécrose de la tête)\n- Rechercher une fracture du cotyle, de la tête ou du col (scanner avant la réduction si possible, sans la retarder)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Examen du nerf sciatique avant tout geste\n- Anesthésie générale avec curarisation\n- Ne jamais forcer s'il existe une fracture du col non déplacée (risque de la déplacer)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal sur un plan dur, aide pour la contre-traction du bassin"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Manœuvre d'Allis : hanche et genou fléchis à 90°, traction dans l'axe du fémur vers le plafond, légère rotation\n- Ressaut de réduction, test de stabilité en flexion\n- Radiographie et scanner après réduction : congruence, fragment incarcéré\n- Réduction impossible ou incarcération : réduction à ciel ouvert (voie postérieure)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui selon les lésions ; pas de précaution spécifique si hanche stable\n- Surveiller la nécrose (IRM à 3 mois)"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose de la tête fémorale\n- Paralysie sciatique\n- Instabilité récidivante\n- Arthrose, ossifications"
+}
+]
+},
+{
+"id": "t-tete-femorale",
+"titre": "Fracture de la tête fémorale (Pipkin)",
+"os": "hanche",
+"fracture": "Luxation de hanche",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture de la tête associée à une luxation de hanche\n- Fragment sous la fovéa (Pipkin I) petit : excision ; fragment portant (Pipkin II) : ostéosynthèse ; avec fracture du col (III) ou du cotyle (IV) : traitement adapté"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner après réduction\n- Voie antérieure (Smith-Petersen) pour un fragment antérieur, luxation chirurgicale de Ganz pour une exposition complète\n- Vis sans tête enfouies"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Abord du fragment, lavage de l'articulation\n- Réduction anatomique, vis enfouies sous le cartilage\n- Petit fragment infra-fovéal non portant : excision\n- Réparation capsulaire"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose de la tête\n- Arthrose\n- Ossifications hétérotopiques"
+}
+]
+},
+{
+"id": "t-col-jeune",
+"titre": "Fracture du col du sujet jeune : vis-plaque ou système angulaire",
+"os": "hanche",
+"fracture": "Fracture du col du fémur",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture déplacée du col chez le sujet jeune (moins de 60-65 ans) : urgence pour conserver la tête\n- Trait vertical (Pauwels III) instable en cisaillement"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Implant angulaire stable : vis-plaque à compression avec vis anti-rotatoire, ou système dédié au col (type FNS)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Table orthopédique : périnée sur un appui protégé, pied du côté opéré dans la botte\n- Membre sain en abduction-flexion (« gynécologique ») ou en ciseau\n- Amplificateur de brillance entre les jambes, face et profil vérifiés avant le champage"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction anatomique : fermée sous scopie si parfaite, sinon ouverte (voie antérieure de Smith-Petersen ou Watson-Jones)\n- Broche anti-rotatoire avant le forage\n- Vis ou boulon central et vis anti-rotatoire dans la moitié inférieure et postérieure du col\n- Plaque latérale, compression du foyer"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines, surveillance de la consolidation et de la nécrose"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose de la tête\n- Pseudarthrose\n- Raccourcissement du col\n- Démontage"
+}
+]
+},
+{
+"id": "t-gamma-long",
+"titre": "Clou céphalo-médullaire long",
+"os": "hanche",
+"fracture": "Fracture trochantérienne",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture sous-trochantérienne\n- Fracture trochantérienne à extension diaphysaire\n- Fracture pathologique ou atypique du fémur proximal"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies du fémur entier ; mesurer la longueur et la courbure antérieure (risque de perforer la corticale antérieure distale)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Table orthopédique : périnée sur un appui protégé, pied du côté opéré dans la botte\n- Membre sain en abduction-flexion (« gynécologique ») ou en ciseau\n- Amplificateur de brillance entre les jambes, face et profil vérifiés avant le champage"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction souvent difficile (flexion-abduction-rotation externe du fragment proximal sous l'action des muscles) : réduction ouverte ou percutanée (davier, joystick, cerclage) avant le passage du clou\n- Point d'entrée au sommet du grand trochanter, en dedans\n- Alésage, clou, vis céphalique centrée\n- Verrouillage distal à main levée (technique du cercle parfait)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui selon la réduction"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Cal vicieux en varus\n- Pseudarthrose\n- Perforation de la corticale antérieure distale\n- Cut-out"
+}
+]
+},
+{
+"id": "t-grand-trochanter",
+"titre": "Fracture isolée du grand trochanter",
+"os": "hanche",
+"fracture": "Fracture trochantérienne",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture déplacée du grand trochanter de plus de 1 cm (insuffisance du moyen fessier)\n- Vérifier par IRM qu'il ne s'agit pas d'une fracture trochantérienne incomplète (traitement différent)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Haubanage (broches + cerclage), plaque crochet trochantérienne ou vis"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral, appuis pubien et sacré, bassin bien vertical\n- Coussin sous l'aisselle du côté sain\n- Membre opéré libre dans un jersey stérile"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie latérale, incision du fascia lata\n- Réduction du fragment avec le moyen fessier\n- Haubanage ou plaque à crochets prenant le sommet du trochanter, vis dans la diaphyse"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui protégé, pas d'abduction active contrariée 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pseudarthrose, boiterie\n- Gêne du matériel, bursite"
+}
+]
+},
+{
+"id": "t-fracture-pathologique",
+"titre": "Fracture pathologique du fémur proximal",
+"os": "hanche",
+"fracture": "Fracture pathologique",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture ou lésion lytique à risque (score de Mirels ≥ 9) sur métastase ou myélome\n- Objectif : lever immédiat et indolore, solidité pour toute la vie restante"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Bilan d'extension, biopsie si primitif inconnu\n- Embolisation préopératoire des lésions hypervascularisées (rein, thyroïde, myélome)\n- Clou long cervico-céphalique (protège tout le fémur) ou prothèse de résection si destruction de la tête et du col"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Table orthopédique : périnée sur un appui protégé, pied du côté opéré dans la botte\n- Membre sain en abduction-flexion (« gynécologique ») ou en ciseau\n- Amplificateur de brillance entre les jambes, face et profil vérifiés avant le champage"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "# Enclouage\n- Clou long, vis céphalique ; curetage et cimentation de la lésion si besoin\n# Prothèse\n- Résection de la tumeur, tige cimentée longue, reconstruction des insertions musculaires\n- Prélèvements pour l'histologie"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui complet immédiat, radiothérapie de la zone une fois la cicatrice acquise"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Saignement important\n- Progression tumorale, démontage\n- Embolie lors de l'alésage ou de la cimentation\n- Luxation (prothèse)"
+}
+]
+},
+{
+"id": "t-periprothetique-revision",
+"titre": "Fracture péri-prothétique avec tige descellée (révision)",
+"os": "hanche",
+"fracture": "Fracture péri-prothétique",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture autour d'une tige descellée (Vancouver B2) ou avec stock osseux insuffisant (B3)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies successives (liseré, enfoncement), bilan infectieux (CRP, ponction)\n- Tige longue de révision à fixation distale (modulaire), câbles, ± allogreffe"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral, appuis pubien et sacré, bassin bien vertical\n- Coussin sous l'aisselle du côté sain\n- Membre opéré libre dans un jersey stérile"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie postéro-latérale ou trans-fémorale (volet fémoral étendu)\n- Ablation de la tige descellée et du ciment\n- Prélèvements bactériologiques\n- Réduction des fragments autour d'une tige longue passant le foyer d'au moins deux diamètres d'os\n- Cerclages, révision du cotyle si nécessaire"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui protégé selon la stabilité de la tige"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Luxation\n- Infection\n- Enfoncement de la tige\n- Pseudarthrose"
+}
+]
+},
+{
+"id": "t-femur-plaque",
+"titre": "Plaque de la diaphyse fémorale",
+"os": "femur",
+"fracture": "Fracture de la diaphyse fémorale",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture du fémur quand l'enclouage est impossible : canal étroit ou obstrué (implant), fracture péri-prothétique, enfant à cartilages ouverts proches de la fin de croissance, polytraumatisé sur table ordinaire"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Plaque large 4,5 mm longue, insertion mini-invasive (MIPO) le plus souvent"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal ou latéral, scopie"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie latérale ou mini-incisions, plaque glissée sous le vaste latéral\n- Réduction indirecte : longueur, axe, rotation contrôlés sur le côté sain\n- Montage en pont pour les fractures comminutives (vis espacées), compression pour les fractures simples\n- Respect des perforantes (pas de dépériostage)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui partiel jusqu'au cal"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pseudarthrose, rupture de plaque\n- Cal vicieux\n- Infection"
+}
+]
+},
+{
+"id": "t-fixateur-femur",
+"titre": "Fixateur externe fémoral (damage control)",
+"os": "femur",
+"fracture": "Fracture de la diaphyse fémorale",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Polytraumatisé instable, fracture ouverte grave, lésion vasculaire à réparer : stabilisation rapide en attente de l'enclouage"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Fiches de 5 à 6 mm antéro-latérales ; si possible conversion en clou dans les 2 semaines"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Fiches latérales ou antéro-latérales, deux par fragment, à distance du futur point d'entrée du clou\n- Réduction par traction, barres et rotules\n- Contrôle de la longueur et de l'axe"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Soins de fiches ; conversion précoce (moins de 2 semaines) pour limiter l'infection"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection sur fiches\n- Raideur du genou (fiches transfixiant le quadriceps)\n- Perte de réduction"
+}
+]
+},
+{
+"id": "t-hoffa",
+"titre": "Fracture de Hoffa (condyle fémoral postérieur)",
+"os": "femur",
+"fracture": "Fracture de l’extrémité distale du fémur",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture frontale du condyle fémoral (souvent latéral), isolée ou associée à une fracture sus-condylienne (à rechercher au scanner)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Vis antéro-postérieures (ou postéro-antérieures) perpendiculaires au trait, ± plaque de soutien postérieure"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Arthrotomie para-patellaire latérale (ou médiale), genou fléchi pour exposer le condyle\n- Réduction du fragment postérieur, broches\n- Vis de traction sans tête enfouies sous le cartilage, d'avant en arrière\n- Fragment très postérieur ou comminutif : plaque de soutien par voie postérieure"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Mobilisation précoce, décharge 6 à 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Déplacement secondaire\n- Nécrose du fragment\n- Arthrose"
+}
+]
+},
+{
+"id": "t-periprothetique-ptg",
+"titre": "Fracture péri-prothétique au-dessus d’une prothèse de genou",
+"os": "femur",
+"fracture": "Fracture péri-prothétique",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture sus-condylienne autour d'une prothèse de genou bien fixée\n- Prothèse descellée ou fragment trop petit : révision ou prothèse de reconstruction"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Type de prothèse (boîte ouverte pour un clou rétrograde ?), stock osseux distal\n- Plaque latérale verrouillée, clou rétrograde, ou les deux (« nail-plate »)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Plaque latérale verrouillée en mini-invasif, vis verrouillées autour des pièces\n- Ou clou rétrograde par l'échancrure de la prothèse\n- Rétablir l'axe et la rotation (comparer au côté sain)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Mobilisation précoce, appui protégé"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pseudarthrose\n- Cal vicieux\n- Raideur\n- Infection de la prothèse"
+}
+]
+},
+{
+"id": "t-prothese-reconstruction",
+"titre": "Prothèse de reconstruction pour fracture distale du fémur",
+"os": "femur",
+"fracture": "Fracture de l’extrémité distale du fémur",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture articulaire très comminutive du fémur distal chez le sujet âgé, os ostéoporotique, arthrose préexistante, prothèse descellée\n- Objectif : appui immédiat"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Prothèse charnière avec remplacement du fémur distal (prothèse de résection), tige cimentée"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie para-patellaire médiale\n- Résection des fragments distaux (garder les attaches ligamentaires si possible)\n- Coupes tibiales, essais, réglage de la hauteur de l'interligne et de la rotation\n- Cimentation des tiges, charnière\n- Fermeture soigneuse de l'appareil extenseur"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui complet immédiat, mobilisation"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection\n- Descellement\n- Luxation de la patella\n- Complications générales du sujet âgé"
+}
+]
+},
+{
+"id": "t-ecmes-femur",
+"titre": "Embrochage élastique du fémur (enfant)",
+"os": "femur",
+"fracture": "Fracture de la diaphyse fémorale",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture diaphysaire du fémur chez l'enfant de 5 à 12 ans environ, poids inférieur à 45-50 kg"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Deux broches élastiques de diamètre égal à 40 % du canal, pré-cintrées"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Table orthopédique : périnée sur un appui protégé, pied du côté opéré dans la botte\n- Membre sain en abduction-flexion (« gynécologique ») ou en ciseau\n- Amplificateur de brillance entre les jambes, face et profil vérifiés avant le champage"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Entrées métaphysaires distales médiale et latérale, 2 cm au-dessus du cartilage de croissance\n- Broches pré-cintrées de la même courbure, montées jusqu'au foyer\n- Réduction, passage du foyer par rotation des broches\n- Une broche vers le col, l'autre vers le grand trochanter\n- Extrémités coupées courtes, non coudées agressivement"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui progressif ; ablation des broches à 4-6 mois"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Irritation cutanée au genou\n- Cal vicieux, raccourcissement\n- Perte de réduction (fracture instable, enfant lourd)"
+}
+]
+},
+{
+"id": "t-patellectomie-partielle",
+"titre": "Patellectomie partielle (pôle inférieur)",
+"os": "genou",
+"fracture": "Fracture de la patella",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture comminutive du pôle inférieur de la patella, non reconstructible, avec perte de l'extension active"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies, scanner\n- Fils non résorbables (ou bandelettes) réinsérant le ligament patellaire, ± cadre de protection"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision médiane\n- Excision des petits fragments du pôle inférieur, en gardant le maximum de patella\n- Fils de Krackow dans le ligament patellaire, passés dans des tunnels longitudinaux de la patella, sortant au pôle supérieur\n- Réinsertion au bord antérieur de la tranche osseuse (évite la bascule de la patella)\n- Cadre de protection (cerclage patella-tubérosité) facultatif ; suture des ailerons"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Attelle en extension, flexion progressive sur 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Patella basse, douleurs fémoro-patellaires\n- Rupture de la réinsertion\n- Faiblesse du quadriceps"
+}
+]
+},
+{
+"id": "t-luxation-patella",
+"titre": "Luxation de la patella : fragment ostéochondral et ligament fémoro-patellaire médial",
+"os": "genou",
+"fracture": "Luxation de la patella",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Première luxation avec fragment ostéochondral libre (fixable ou à exciser)\n- Instabilité récidivante (facteurs : dysplasie, patella haute, TA-GT élevée)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- IRM (fragment, lésion du ligament fémoro-patellaire médial)\n- Fixation du fragment (vis résorbables ou sans tête), réparation ou reconstruction du ligament"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Arthroscopie : bilan, ablation des petits fragments libres\n- Fragment volumineux avec os : arthrotomie, fixation par vis enfouies\n- Réparation du ligament fémoro-patellaire médial à son insertion fémorale (ancres), ou reconstruction par le gracile si récidive\n- Gestes osseux associés selon les facteurs d'instabilité"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Attelle, flexion progressive"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Récidive\n- Raideur\n- Arthrose fémoro-patellaire\n- Fracture de la patella (tunnels)"
+}
+]
+},
+{
+"id": "t-plateau-medial",
+"titre": "Fracture du plateau tibial médial (voie postéro-médiale)",
+"os": "genou",
+"fracture": "Fracture des plateaux tibiaux",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture du plateau médial (Schatzker IV), souvent fracture-luxation à haut risque ligamentaire et vasculaire\n- Fragment postéro-médial des fractures bicondylaires"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner, IRM ; pouls et index de pression systolique\n- Plaque de soutien postéro-médiale"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, hanche en rotation externe et genou fléchi (ou décubitus ventral)"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision le long du bord postéro-médial du tibia\n- Intervalle entre le chef médial du gastrocnémien (en arrière) et la patte d'oie (en avant) ; nerf et veine saphènes protégés\n- Réduction du fragment postéro-médial sur la scopie de profil\n- Plaque de soutien en position anti-glissement, vis dans le fragment"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 semaines, mobilisation précoce"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion vasculaire méconnue (poplitée)\n- Perte de réduction en varus\n- Lésion du nerf saphène"
+}
+]
+},
+{
+"id": "t-plateau-posterieur",
+"titre": "Fragment postérieur du plateau tibial (voie postérieure)",
+"os": "genou",
+"fracture": "Fracture des plateaux tibiaux",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fragment postéro-latéral ou postéro-médial non accessible par voie antérieure\n- Fracture-luxation postérieure du plateau"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner 3D\n- Voie postérieure de Lobenhoffer (postéro-médiale) ou postéro-latérale (Frosch, ostéotomie de la fibula)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral sur billots (thorax et bassin), abdomen libre\n- Appuis protégés (yeux, coudes, genoux)\n- Amplificateur de brillance de profil et de face"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Décubitus ventral\n- Voie de Lobenhoffer : intervalle entre le chef médial du gastrocnémien et le semi-membraneux, désinsertion du poplité\n- Pédicule poplité protégé en dehors, sous le gastrocnémien\n- Réduction, plaque de soutien postérieure\n- Postéro-latéral : le nerf fibulaire commun est repéré et protégé"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion vasculaire poplitée\n- Lésion du nerf fibulaire commun\n- Raideur en extension"
+}
+]
+},
+{
+"id": "t-plateau-arthroscopie",
+"titre": "Fracture du plateau tibial sous arthroscopie",
+"os": "genou",
+"fracture": "Fracture des plateaux tibiaux",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture par enfoncement pur (Schatzker III) ou séparation-enfoncement peu comminutive\n- Bilan et traitement des lésions associées (ménisques, ligaments)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Arthroscopie à basse pression (risque de syndrome des loges), vis percutanées, comblement"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Arthroscopie : lavage de l'hémarthrose, bilan du ménisque\n- Fenêtre corticale métaphysaire, impacteur sous contrôle scopique et arthroscopique pour relever l'enfoncement\n- Comblement (substitut osseux)\n- Vis percutanées sous-chondrales en radeau\n- Suture ou régularisation méniscale"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines, mobilisation précoce ; surveiller les loges"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Syndrome des loges (extravasation du liquide)\n- Affaissement secondaire\n- Arthrose"
+}
+]
+},
+{
+"id": "t-fixateur-genou",
+"titre": "Fixateur externe pontant le genou",
+"os": "genou",
+"fracture": "Fracture des plateaux tibiaux",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture complexe du plateau ou du fémur distal avec parties molles en souffrance (temps 1 avant l'ostéosynthèse)\n- Luxation du genou instable, réparation vasculaire"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Fiches fémorales antéro-latérales et tibiales antéro-médiales, loin des futures voies d'abord\n- Montage en légère flexion"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Deux fiches fémorales (antéro-latérales, au-dessus du cul-de-sac sous-quadricipital) et deux tibiales (antéro-médiales, sous la zone de fracture et des futures plaques)\n- Traction pour réaligner et ligamentotaxis\n- Barres et rotules, genou à 10-20° de flexion\n- Contrôle scopique ; scanner après la mise en place"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Soins de fiches, surélévation ; ostéosynthèse quand la peau le permet"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection sur fiches (et risque de contamination de la future ostéosynthèse)\n- Raideur\n- Perte de réduction"
+}
+]
+},
+{
+"id": "t-epines-tibiales",
+"titre": "Avulsion des épines tibiales (ligament croisé antérieur)",
+"os": "genou",
+"fracture": "Lésion ligamentaire avec avulsion osseuse",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture-avulsion des épines tibiales déplacée (Meyers et McKeever II non réductible, III, IV), surtout chez l'enfant et l'adolescent"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies, scanner ou IRM (incarcération du ménisque ou du ligament intermeniscal)\n- Fixation arthroscopique par fils (tirés en trans-osseux) ou vis (en épargnant le cartilage de croissance)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Arthroscopie, lavage, libération de l'incarcération (ligament intermeniscal, corne méniscale)\n- Réduction du fragment avec un crochet\n- Fils passés dans la base du ligament croisé et tirés dans deux tunnels tibiaux, noués sur un pont osseux ; ou vis canulée\n- Contrôle de la réduction et de la stabilité"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Attelle, flexion progressive limitée, rééducation"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Raideur (arthrofibrose)\n- Laxité résiduelle\n- Atteinte du cartilage de croissance"
+}
+]
+},
+{
+"id": "t-avulsion-lcp",
+"titre": "Avulsion osseuse du ligament croisé postérieur",
+"os": "genou",
+"fracture": "Lésion ligamentaire avec avulsion osseuse",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Avulsion de l'insertion tibiale du ligament croisé postérieur déplacée"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographie de profil, scanner, IRM\n- Vis (± rondelle) ou fils, par voie postérieure ou arthroscopique"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral sur billots (thorax et bassin), abdomen libre\n- Appuis protégés (yeux, coudes, genoux)\n- Amplificateur de brillance de profil et de face"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Décubitus ventral, voie postéro-médiale (Burks) entre le chef médial du gastrocnémien et le semi-membraneux\n- Gastrocnémien récliné en dehors avec le pédicule poplité\n- Capsulotomie postérieure, réduction du fragment\n- Vis à spongieux et rondelle, ou fils trans-osseux"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Attelle en extension avec appui sous le mollet (empêche le tiroir postérieur), rééducation"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion vasculaire poplitée\n- Laxité postérieure résiduelle\n- Raideur"
+}
+]
+},
+{
+"id": "t-luxation-genou",
+"titre": "Luxation du genou : prise en charge chirurgicale",
+"os": "genou",
+"fracture": "Luxation du genou",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Luxation du genou (lésion d'au moins deux ligaments) : urgence vasculaire (artère poplitée)\n- Réparation ligamentaire précoce (avant 3 semaines) des lésions périphériques et avulsions"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Réduction immédiate, pouls et index de pression systolique (angio-scanner si < 0,9)\n- IRM\n- Fixateur pontant si instable ou réparation vasculaire"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Urgence : réduction, revascularisation (pontage par chirurgien vasculaire), aponévrotomie, fixateur externe\n- Différé : réparation des structures périphériques (coin postéro-latéral, plan médial) et reconstruction des ligaments croisés (greffes)\n- Nerf fibulaire commun exploré si atteinte postéro-latérale"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Attelle articulée, rééducation longue"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Ischémie, amputation\n- Paralysie du nerf fibulaire commun\n- Raideur\n- Laxité résiduelle"
+}
+]
+},
+{
+"id": "t-tta-ado",
+"titre": "Fracture de la tubérosité tibiale antérieure (adolescent)",
+"os": "genou",
+"fracture": "Fracture de la tubérosité tibiale",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture-avulsion déplacée de la tubérosité tibiale chez l'adolescent en fin de croissance (types Ogden II et III ; III = articulaire)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographie de profil, scanner si articulaire\n- Vis à spongieux de traction (± rondelle), parallèles au cartilage de croissance proche de sa fermeture"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision antérieure\n- Nettoyage du foyer (périoste interposé), contrôle articulaire si type III\n- Réduction, 2 ou 3 vis de traction d'avant en arrière\n- Suture du périoste et des ailerons\n- Surveiller le syndrome des loges (artère récurrente tibiale antérieure)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Attelle 4 à 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Syndrome des loges\n- Genu recurvatum (épiphysiodèse antérieure)\n- Gêne des vis"
+}
+]
+},
+{
+"id": "t-tibia-plaque-ouverte",
+"titre": "Plaque du tibia à ciel ouvert",
+"os": "jambe",
+"fracture": "Fracture de la diaphyse tibiale",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture simple du tibia distal ou proximal avec trait articulaire ou extension métaphysaire nécessitant une réduction anatomique\n- Contre-indication à l'enclouage"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Respect des parties molles (attendre la fonte de l'œdème)\n- Plaque anatomique médiale ou antéro-latérale"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision évitant la crête tibiale (antéro-latérale pour une plaque latérale)\n- Dépériostage limité au foyer\n- Réduction anatomique, vis de traction\n- Plaque de neutralisation ou compression ; fermeture sans tension"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui partiel 6 à 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose cutanée, exposition de la plaque\n- Infection\n- Pseudarthrose"
+}
+]
+},
+{
+"id": "t-jambe-ouverte",
+"titre": "Fracture ouverte de jambe : parage et couverture",
+"os": "jambe",
+"fracture": "Fracture ouverte",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture ouverte du tibia de type II ou III de Gustilo\n- Perte de substance cutanée exposant l'os ou le matériel"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Antibiothérapie précoce (dans l'heure), prévention antitétanique\n- Plan conjoint orthopédiste-plasticien : stabilisation (fixateur ou clou) et couverture dans la semaine (« fix and flap »)\n- Choix du lambeau selon le siège : gastrocnémien (tiers proximal), soléaire (tiers moyen), lambeau libre ou perforant (tiers distal)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Parage : excision des tissus dévitalisés, lavage abondant à basse pression\n- Stabilisation (fixateur provisoire ou clou si contamination faible)\n- Pression négative en attendant la couverture\n- Couverture par lambeau musculaire ou fascio-cutané, greffe de peau"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Surveillance du lambeau, antibiothérapie adaptée"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection, ostéite\n- Nécrose du lambeau\n- Pseudarthrose\n- Amputation secondaire"
+}
+]
+},
+{
+"id": "t-ecmes-tibia",
+"titre": "Embrochage élastique du tibia (enfant)",
+"os": "jambe",
+"fracture": "Fracture de la diaphyse tibiale",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture diaphysaire instable du tibia de l'enfant, irréductible ou instable sous plâtre, fracture ouverte"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Deux broches élastiques (40 % du canal chacune)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Entrées métaphysaires proximales médiale et latérale, en arrière de la tubérosité tibiale et sous le cartilage de croissance\n- Broches pré-cintrées, réduction et passage du foyer\n- Contrôle de l'axe (tendance au valgus)\n- Extrémités coupées courtes"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Botte de protection quelques semaines ; ablation des broches à 4-6 mois"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Cal vicieux en valgus ou recurvatum\n- Irritation cutanée\n- Syndrome des loges"
+}
+]
+},
+{
+"id": "t-malleole-laterale",
+"titre": "Ostéosynthèse de la malléole latérale isolée",
+"os": "cheville",
+"fracture": "Fracture de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture isolée de la malléole latérale déplacée ou instable (bâillement médial au test de stress ou en charge = lésion du deltoïde)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies en charge si possible, test de stress en rotation externe\n- Vis de traction + plaque de neutralisation latérale, plaque postérieure anti-glissement, ou plaque verrouillée (ostéoporose)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision latérale ou postéro-latérale ; nerf fibulaire superficiel repéré en haut de l'incision\n- Réduction de la longueur et de la rotation de la fibula (davier), vis de traction perpendiculaire au trait\n- Plaque latérale (tiers de tube) ou postérieure anti-glissement\n- Contrôle de la mortaise et de la syndesmose"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Botte ou attelle, appui protégé selon la stabilité"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion du nerf fibulaire superficiel\n- Gêne de la plaque\n- Infection, désunion cutanée"
+}
+]
+},
+{
+"id": "t-malleole-mediale",
+"titre": "Ostéosynthèse de la malléole médiale isolée",
+"os": "cheville",
+"fracture": "Fracture de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture isolée déplacée de la malléole médiale\n- Fracture verticale (mécanisme d'adduction) avec impaction du pilon médial"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies, scanner si trait vertical\n- 2 vis à spongieux, haubanage (petit fragment), plaque anti-glissement (trait vertical)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision médiale centrée sur la malléole ; veine et nerf saphènes protégés\n- Ablation du périoste interposé dans le trait, réduction de l'impaction du pilon médial si présente\n- 2 vis parallèles perpendiculaires au trait, ou haubanage\n- Trait vertical : vis horizontales et plaque de soutien"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Botte, appui protégé 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pseudarthrose\n- Gêne des vis\n- Lésion du nerf saphène"
+}
+]
+},
+{
+"id": "t-trimalleolaire",
+"titre": "Ostéosynthèse trimalléolaire",
+"os": "cheville",
+"fracture": "Fracture de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture des trois malléoles (latérale, médiale, postérieure), souvent fracture-luxation postérieure"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Réduction et contention en urgence\n- Scanner pour le fragment postérieur (taille, marche, incarcération)\n- Ordre habituel : malléole postérieure (voie postéro-latérale), latérale, puis médiale"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral pour l'abord postérieur, puis retournement ou décubitus latéral/dorsal pour l'abord médial"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie postéro-latérale : fixation du fragment postérieur (plaque anti-glissement ou vis) puis de la fibula par la même incision\n- Voie médiale : malléole médiale\n- Test de la syndesmose ; souvent stable après fixation de la malléole postérieure\n- Contrôle de la congruence talo-crurale"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Complications cutanées\n- Arthrose\n- Mauvaise réduction de la syndesmose"
+}
+]
+},
+{
+"id": "t-maisonneuve",
+"titre": "Fracture de Maisonneuve",
+"os": "cheville",
+"fracture": "Fracture de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture haute de la fibula (col) avec rupture de la syndesmose et du ligament deltoïde ou fracture de la malléole médiale : instabilité majeure de la mortaise"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies de la jambe entière\n- Pas d'ostéosynthèse de la fibula haute (nerf fibulaire commun) : réduction et fixation de la syndesmose"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction de la longueur et de la rotation de la fibula distale dans l'incisure (davier, contrôle visuel par une petite voie antéro-latérale si besoin)\n- 2 vis de syndesmose ou boutons suturables\n- Malléole médiale fixée si fracturée ; deltoïde réparé selon les habitudes"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Mauvaise réduction de la syndesmose (arthrose)\n- Rupture des vis"
+}
+]
+},
+{
+"id": "t-clou-fibula",
+"titre": "Enclouage de la fibula (sujet âgé, peau fragile)",
+"os": "cheville",
+"fracture": "Fracture de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture instable de la malléole latérale chez le sujet âgé, diabétique ou artéritique, à peau fragile"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Clou fibulaire verrouillé introduit par la pointe de la malléole"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Petite incision à la pointe de la malléole latérale\n- Réduction fermée ou percutanée, guide puis alésage du canal\n- Clou, verrouillage, ± vis de syndesmose à travers le clou\n- Malléole médiale percutanée si besoin"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui protégé selon la stabilité"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Perte de réduction (rotation)\n- Gêne de l'extrémité du clou\n- Infection limitée par le petit abord"
+}
+]
+},
+{
+"id": "t-clou-ttc",
+"titre": "Clou tibio-talo-calcanéen pour fracture de cheville du sujet âgé",
+"os": "cheville",
+"fracture": "Fracture de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture instable de la cheville chez le sujet âgé fragile, neuropathique (diabète) ou à la peau précaire, ne pouvant respecter une décharge"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Clou rétrograde passant par le calcanéus, le talus et le tibia, sans préparation articulaire (fixation « transitoire » souvent laissée en place)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction de la cheville (talus sous le tibia)\n- Incision plantaire sous le calcanéus, en dehors du pédicule plantaire latéral\n- Guide à travers calcanéus, talus et tibia sous scopie, alésage\n- Clou, verrouillage calcanéen et tibial"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Appui immédiat protégé"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Lésion du pédicule plantaire latéral\n- Fracture autour du clou\n- Infection"
+}
+]
+},
+{
+"id": "t-fixateur-cheville",
+"titre": "Fixateur externe pontant de cheville",
+"os": "cheville",
+"fracture": "Fracture du pilon tibial",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture du pilon ou fracture-luxation de cheville avec parties molles en souffrance : temps 1 de la stratégie en deux temps"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Fiches tibiales antéro-médiales hautes (loin des futures voies d'abord), broche ou fiche transcalcanéenne, ± fiche dans le 1er métatarsien"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Fiches tibiales à distance de la zone de fracture\n- Broche transfixiante du calcanéus d'avant-dedans en arrière-dehors (pédicule tibial postérieur protégé)\n- Traction pour réaligner (ligamentotaxis), montage triangulaire, pied à angle droit\n- Ostéosynthèse de la fibula possible dans le même temps"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Surélévation, soins de fiches ; scanner après le montage"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection sur fiches\n- Lésion du pédicule tibial postérieur\n- Perte de réduction"
+}
+]
+},
+{
+"id": "t-luxation-cheville",
+"titre": "Réduction d’une luxation de la cheville",
+"os": "cheville",
+"fracture": "Luxation de la cheville",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture-luxation de la cheville : réduction immédiate (souffrance cutanée, compression vasculo-nerveuse), avant même la radiographie si la peau blanchit"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Analgésie ou sédation\n- Contention postérieure ou plâtre, radiographies de contrôle"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, genou fléchi au bord du lit (détend le triceps sural)"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Traction dans l'axe en saisissant le talon, contre-traction sur la jambe\n- Manœuvre inverse du déplacement (le plus souvent : ramener le talus en avant et en dedans)\n- Contention bien moulée\n- Contrôle des pouls et de la sensibilité avant et après"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Surélévation, surveillance cutanée ; ostéosynthèse quand la peau le permet"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose cutanée\n- Lésion vasculo-nerveuse\n- Réduction instable (fixateur externe)"
+}
+]
+},
+{
+"id": "t-tendons-fibulaires",
+"titre": "Luxation des tendons fibulaires",
+"os": "cheville",
+"fracture": "Lésion tendineuse",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Luxation aiguë ou récidivante des tendons fibulaires (désinsertion du rétinaculum supérieur des fibulaires), souvent prise pour une entorse"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- IRM ou échographie dynamique\n- Réinsertion du rétinaculum (ancres), ± approfondissement de la gouttière rétro-malléolaire"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision rétro-malléolaire latérale ; nerf sural protégé\n- Exploration des tendons (fissure du court fibulaire à réparer)\n- Approfondissement de la gouttière si elle est plate ou convexe\n- Réinsertion du rétinaculum sur la fibula par ancres ou trans-osseux"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Botte 4 à 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Récidive\n- Lésion du nerf sural\n- Adhérences, douleurs"
+}
+]
+},
+{
+"id": "t-talus-corps",
+"titre": "Fracture du corps du talus",
+"os": "pied",
+"fracture": "Fracture du talus",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture déplacée du corps du talus (trait dans le dôme) : réduction anatomique"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Accès au dôme : ostéotomie de la malléole médiale (pré-percée), ou voie postérieure\n- Vis sans tête enfouies"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie antéro-médiale prolongée par une ostéotomie en chevron de la malléole médiale, pré-percée pour la refixation\n- Exposition du dôme, réduction des fragments, vis enfouies sous le cartilage\n- Refixation de la malléole (2 vis)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 10 à 12 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose du talus\n- Arthrose talo-crurale et sous-talienne\n- Pseudarthrose de l'ostéotomie"
+}
+]
+},
+{
+"id": "t-talus-processus",
+"titre": "Fracture des processus latéral et postérieur du talus",
+"os": "pied",
+"fracture": "Fracture du talus",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture du processus latéral (« snowboarder's fracture ») ou du processus postérieur, déplacée, avec un fragment assez gros pour être fixé ; sinon excision"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner indispensable (souvent invisible sur les radiographies)\n- Vis de 2 à 3 mm ou excision"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral (processus latéral) ou ventral (processus postérieur)"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Processus latéral : incision en regard du sinus du tarse, réduction, vis ; petits fragments excisés\n- Processus postérieur : voie postéro-médiale ou postéro-latérale, en protégeant le pédicule tibial postérieur et le long fléchisseur de l'hallux"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Arthrose sous-talienne\n- Pseudarthrose\n- Lésion du nerf sural ou du pédicule tibial postérieur"
+}
+]
+},
+{
+"id": "t-luxation-subtalienne",
+"titre": "Luxation sous-talienne et énucléation du talus",
+"os": "pied",
+"fracture": "Luxation du pied",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Luxation sous-talienne (médiale le plus souvent) ou énucléation totale du talus : réduction en urgence (souffrance cutanée)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies, scanner après réduction (fractures associées)\n- Réduction fermée sous anesthésie ; ouverte si incarcération (tibial postérieur dans les luxations latérales, rétinaculum)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Genou fléchi, traction sur le pied, accentuation de la déformation puis manœuvre inverse\n- Réduction ouverte si échec : libération de l'incarcération\n- Stabilisation par broches ou fixateur si instable ; énucléation : réimplantation du talus et fixation"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Botte 4 à 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose du talus (surtout énucléation)\n- Infection (luxations ouvertes)\n- Arthrose, raideur"
+}
+]
+},
+{
+"id": "t-calc-etendue",
+"titre": "Calcanéus par voie latérale étendue",
+"os": "pied",
+"fracture": "Fracture du calcanéus",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture thalamique complexe (Sanders III-IV) nécessitant une exposition complète de la paroi latérale\n- Fracture ancienne en cours de consolidation"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Attendre la fonte de l'œdème (plis cutanés, 7-14 jours)\n- Contre-indications relatives : tabac, diabète, artériopathie\n- Plaque latérale anatomique"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral, appuis pubien et sacré, bassin bien vertical\n- Coussin sous l'aisselle du côté sain\n- Membre opéré libre dans un jersey stérile"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Incision en L : branche verticale entre fibula et tendon calcanéen, branche horizontale à la limite de la peau plantaire\n- Lambeau de pleine épaisseur levé au ras de l'os avec les tendons fibulaires et le nerf sural, tenu par broches (« no touch »)\n- Réduction : tubérosité (broche de Schanz), thalamus relevé, processus antérieur\n- Plaque latérale, vis vers le sustentaculum\n- Fermeture en deux plans sur drain"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 10 à 12 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose du lambeau à l'angle, infection\n- Lésion du nerf sural\n- Arthrose sous-talienne"
+}
+]
+},
+{
+"id": "t-calc-percutane",
+"titre": "Calcanéus par vissage percutané",
+"os": "pied",
+"fracture": "Fracture du calcanéus",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture extra-articulaire ou thalamique simple (Sanders II) réductible, patient à risque cutané"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Réduction par broche de Schanz dans la tubérosité, vis canulées"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral, appuis pubien et sacré, bassin bien vertical\n- Coussin sous l'aisselle du côté sain\n- Membre opéré libre dans un jersey stérile"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Broche de Schanz dans la tubérosité : traction, correction du varus et de la hauteur\n- Relèvement percutané du thalamus par un poinçon via le sinus du tarse\n- Vis de la tubérosité vers le sustentaculum et vers le processus antérieur, sous scopie (profil, Broden, axiale)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 à 10 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Réduction imparfaite\n- Lésion du nerf sural\n- Arthrose sous-talienne"
+}
+]
+},
+{
+"id": "t-tuberosite-calc",
+"titre": "Avulsion de la tubérosité calcanéenne",
+"os": "pied",
+"fracture": "Fracture du calcanéus",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture-avulsion « en bec » de la tubérosité (insertion du tendon calcanéen) : urgence cutanée (la peau postérieure est mise en tension par le fragment)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographie de profil\n- Réduction et fixation en urgence par vis de traction (± rondelle) ou haubanage"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus ventral sur billots (thorax et bassin), abdomen libre\n- Appuis protégés (yeux, coudes, genoux)\n- Amplificateur de brillance de profil et de face"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Pied en équin pour détendre le tendon calcanéen\n- Réduction percutanée ou par petite incision, broches\n- Vis de traction de la tubérosité vers la plante\n- Contrôle de la peau postérieure en fin d'intervention"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Botte en équin 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose cutanée postérieure\n- Démontage (os ostéoporotique)\n- Faiblesse du triceps"
+}
+]
+},
+{
+"id": "t-arthrodese-subtalienne",
+"titre": "Arthrodèse sous-talienne primaire",
+"os": "pied",
+"fracture": "Fracture du calcanéus",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture thalamique très comminutive (Sanders IV) non reconstructible, dans le même temps que la reconstruction de la forme du calcanéus"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Voie du sinus du tarse ou latérale\n- Vis de gros diamètre du calcanéus vers le talus"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus latéral, appuis pubien et sacré, bassin bien vertical\n- Coussin sous l'aisselle du côté sain\n- Membre opéré libre dans un jersey stérile"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Restaurer d'abord la hauteur, la longueur et l'axe du calcanéus (angle de Böhler, varus/valgus)\n- Avivement complet des surfaces sous-taliennes postérieures\n- Greffe (os local ou spongieux)\n- 2 vis du calcanéus au talus, sous scopie\n- Plaque de rappel si besoin"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 à 12 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pseudarthrose\n- Cal vicieux en varus\n- Infection\n- Conflit fibulaire"
+}
+]
+},
+{
+"id": "t-naviculaire",
+"titre": "Fracture du naviculaire",
+"os": "pied",
+"fracture": "Fracture du médio-pied",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture déplacée du corps du naviculaire (marche articulaire talo-naviculaire), fracture de la tubérosité déplacée (tibial postérieur)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Vis, mini-plaques, ± fixateur pontant ou greffe si comminution"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie dorso-médiale entre tibial antérieur et long extenseur de l'hallux\n- Réduction des fragments en préservant leurs attaches capsulaires\n- Vis de traction et plaque pontante talus-cunéiformes si comminution\n- Tubérosité : réinsertion du tibial postérieur"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Nécrose\n- Arthrose talo-naviculaire\n- Effondrement de l'arche médiale"
+}
+]
+},
+{
+"id": "t-cuboide",
+"titre": "Fracture du cuboïde (« casse-noix »)",
+"os": "pied",
+"fracture": "Fracture du médio-pied",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture par compression du cuboïde avec raccourcissement de la colonne latérale du pied"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Restauration de la longueur de la colonne latérale : distraction, greffe, plaque"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie latérale sur le cuboïde ; nerf sural et tendons fibulaires protégés\n- Distraction de la colonne latérale (distracteur ou fixateur entre calcanéus et 4e-5e métatarsiens)\n- Relèvement des surfaces articulaires, greffe\n- Plaque de pontage"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pied plat et abductus (colonne latérale courte)\n- Arthrose calcanéo-cuboïdienne"
+}
+]
+},
+{
+"id": "t-chopart",
+"titre": "Lésion de Chopart",
+"os": "pied",
+"fracture": "Fracture du médio-pied",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Luxation ou fracture-luxation de l'articulation transverse du tarse (talo-naviculaire et calcanéo-cuboïdienne), souvent méconnue"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Réduction et stabilisation : broches, vis, plaques pontantes ou fixateur externe"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Réduction fermée ou par voies dorso-médiale et latérale\n- Fixation de la colonne médiale (talo-naviculaire) puis latérale (calcanéo-cuboïdienne), en rétablissant leur longueur\n- Plaques pontantes ou broches temporaires"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Arthrose\n- Déformation du pied\n- Raideur"
+}
+]
+},
+{
+"id": "t-lisfranc-arthrodese",
+"titre": "Arthrodèse primaire de Lisfranc",
+"os": "pied",
+"fracture": "Lésion de Lisfranc",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Lésion de Lisfranc purement ligamentaire (meilleurs résultats que l'ostéosynthèse dans plusieurs études)\n- Lésion très comminutive des bases métatarsiennes"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Scanner\n- Arthrodèse des 1re, 2e (± 3e) cunéo-métatarsiennes ; rayons latéraux seulement brochés"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Voie dorsale entre long et court extenseurs de l'hallux\n- Avivement du cartilage des articulations cunéo-métatarsiennes médiales\n- Réduction (base de M2 dans sa mortaise)\n- Vis de compression croisées ou plaques dorsales, vis de Lisfranc\n- Broches pour les 4e et 5e rayons"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge 6 à 8 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Pseudarthrose\n- Métatarsalgie de transfert\n- Lésion de l'artère dorsale du pied"
+}
+]
+},
+{
+"id": "t-metatarsiens",
+"titre": "Fractures des métatarsiens",
+"os": "pied",
+"fracture": "Fracture des métatarsiens",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture déplacée dans le plan sagittal (tête ascensionnée ou abaissée : métatarsalgies)\n- Fractures multiples, fracture du 1er métatarsien déplacée"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies en charge si possible\n- Broches centromédullaires rétrogrades ou plaques dorsales (1er rayon, fractures multiples)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Broche : introduite à la base de la phalange (pied en flexion dorsale), rétrograde dans le métatarsien jusqu'à sa base\n- Plaque : voie dorsale dans l'espace intermétatarsien, entre les tendons extenseurs\n- Rétablir la longueur et la hauteur de la tête"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Chaussure de décharge de l'avant-pied 6 semaines ; ablation des broches à 4-6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Métatarsalgies de transfert\n- Cal vicieux\n- Infection sur broche"
+}
+]
+},
+{
+"id": "t-hallux-orteils",
+"titre": "Fractures et luxations de l’hallux et des orteils",
+"os": "pied",
+"fracture": "Fracture des phalanges et luxations",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Fracture articulaire déplacée de la phalange proximale de l'hallux\n- Luxation métatarso-phalangienne irréductible (incarcération des sésamoïdes ou de la plaque plantaire)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Radiographies\n- Broches, vis, mini-plaques ; réduction ouverte des luxations irréductibles"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Hallux : voie médiale, réduction articulaire, vis ou mini-plaque\n- Luxation métatarso-phalangienne irréductible : voie dorsale, libération de la plaque plantaire incarcérée, réduction, broche temporaire\n- Orteils latéraux : réduction et syndactylie le plus souvent"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Chaussure de décharge 4 à 6 semaines"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Raideur de l'hallux, arthrose\n- Récidive de la luxation"
+}
+]
+},
+{
+"id": "t-loges-pied",
+"titre": "Syndrome des loges du pied",
+"os": "pied",
+"fracture": "Syndrome des loges",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Syndrome des loges du pied (écrasement, fracture du calcanéus ou de Lisfranc) : douleur, tension, pression intra-compartimentale élevée"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Ouvrir les 9 loges du pied\n- Mesure des pressions si doute"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Deux incisions dorsales (sur les 2e et 4e métatarsiens) : loges interosseuses et adductrice\n- Une incision médiale le long de l'arche : loges médiale, superficielle, latérale et calcanéenne (pédicule plantaire médial protégé)\n- Incisions laissées ouvertes ; stabilisation des fractures associées"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Fermeture différée ou greffe de peau"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Griffe des orteils, douleurs chroniques (séquelles d'ischémie)\n- Infection"
+}
+]
+},
+{
+"id": "t-amputation",
+"titre": "Amputation traumatique (trans-tibiale et pied)",
+"os": "jambe",
+"fracture": "Amputation",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Membre non viable ou non reconstructible (écrasement majeur, ischémie dépassée, infection incontrôlable)\n- Décision collégiale ; scores (MESS) seulement indicatifs"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Niveau le plus distal permettant un moignon solide et appareillable : trans-tibiale (idéalement 12-15 cm sous l'interligne), Chopart ou Lisfranc pour le pied\n- Souvent en deux temps (parage, puis fermeture)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "# Trans-tibiale\n- Lambeau postérieur long (gastrocnémien-soléaire), section du tibia biseautée en avant, fibula 1 à 2 cm plus courte\n- Nerfs tirés et sectionnés haut (névromes), ligature séparée des vaisseaux\n- Myodèse ou myoplastie, fermeture sans tension\n# Pied\n- Lisfranc ou Chopart avec rééquilibrage tendineux (réinsertion du tibial antérieur, allongement du tendon calcanéen pour éviter l'équin)"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Pansement compressif, prévention du flessum du genou, appareillage précoce"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Infection, nécrose du lambeau\n- Névrome, douleur du membre fantôme\n- Équin (amputations du pied)"
+}
+]
+},
+{
+"id": "t-infection-materiel",
+"titre": "Infection sur matériel d’ostéosynthèse",
+"os": "general",
+"fracture": "Infection et pseudarthrose",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Infection du site opératoire avec matériel en place : précoce (moins de 3 semaines, matériel conservé si stable), retardée ou tardive (biofilm : ablation ou changement du matériel)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Bilan : CRP, imagerie, ponction ; antibiothérapie seulement après les prélèvements\n- Stratégie : lavage-débridement avec conservation du matériel, ou ablation, ou changement (en un ou deux temps)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Excision de la cicatrice et des tissus infectés, 5 prélèvements bactériologiques profonds (instruments différents)\n- Lavage abondant\n- Matériel stable et infection précoce : conservation ; sinon ablation, curetage du canal, stabilisation par fixateur ou nouveau matériel\n- Ciment ou billes aux antibiotiques, couverture par lambeau si besoin"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Antibiothérapie adaptée prolongée (souvent 6 à 12 semaines), avis de réunion pluridisciplinaire"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Récidive, ostéite chronique\n- Pseudarthrose\n- Amputation dans les cas extrêmes"
+}
+]
+},
+{
+"id": "t-pseudarthrose-cal",
+"titre": "Pseudarthrose et cal vicieux",
+"os": "general",
+"fracture": "Infection et pseudarthrose",
+"sections": [
+{
+"titre": "1. INDICATIONS",
+"texte": "- Pseudarthrose (absence de consolidation à 6-9 mois) : hypertrophique (défaut de stabilité), atrophique (défaut biologique), infectée\n- Cal vicieux symptomatique (axe, rotation, longueur)"
+},
+{
+"titre": "2. PLANIFICATION PRÉOPÉRATOIRE",
+"texte": "- Bilan infectieux systématique, scanner\n- Pseudarthrose hypertrophique : stabiliser (changement de clou alésé, plaque de compression) ; atrophique : greffe (crête iliaque, technique de Masquelet si perte de substance)\n- Cal vicieux : ostéotomie planifiée (calques, scanner de rotation)"
+},
+{
+"titre": "3. INSTALLATION AU BLOC",
+"texte": "- Décubitus dorsal, billot sous la fesse si besoin\n- Garrot pneumatique à la racine du membre si utile\n- Amplificateur de brillance du côté opposé"
+},
+{
+"titre": "4. CHAMPAGE",
+"texte": "- Badigeon antiseptique en deux temps (détersion puis antisepsie alcoolique), du garrot jusqu'aux extrémités\n- Jersey stérile sur l'extrémité, champs adhésifs\n- Housse stérile de l'amplificateur de brillance\n- Antibioprophylaxie (céfazoline) dans l'heure qui précède l'incision"
+},
+{
+"titre": "5. TEMPS OPÉRATOIRES DÉTAILLÉS",
+"texte": "- Ablation du matériel, prélèvements\n- Avivement des berges jusqu'à l'os qui saigne, recanalisation du canal\n- Stabilisation rigide adaptée\n- Greffe spongieuse autologue (crête iliaque) ou membrane induite\n- Cal vicieux : ostéotomie, correction, ostéosynthèse"
+},
+{
+"titre": "6. SUITES OPÉRATOIRES",
+"texte": "- Décharge selon le montage, suivi radiologique"
+},
+{
+"titre": "7. COMPLICATIONS À SURVEILLER",
+"texte": "- Échec de consolidation\n- Infection\n- Douleurs du site de prélèvement de la greffe"
 }
 ]
 }

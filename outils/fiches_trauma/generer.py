@@ -2,7 +2,7 @@
 import os, sys, json, importlib
 ici = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ici)
 import base
-for nom in sorted(f[:-3] for f in os.listdir(ici) if f[0] in 'abcde' and f[1] == '_' and f.endswith('.py')):
+for nom in sorted(f[:-3] for f in os.listdir(ici) if f[0].isalpha() and f[1] == '_' and f != 'base.py' and f.endswith('.py')):
     importlib.import_module(nom)
 ids = [f['id'] for f in base.FICHES]; assert len(ids) == len(set(ids)), 'identifiants en double'
 sortie = os.path.join(ici, '..', '..', 'fiches-trauma.js')
