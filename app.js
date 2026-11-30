@@ -768,10 +768,8 @@ function renderClassif() {
 // Catalogue dans atlas.js ; chaque sujet est un PDF (page de texte + planche) dans atlas/<page>.pdf.
 // Un PDF ouvert une fois reste disponible hors connexion (copie du service worker) ; une région peut être enregistrée d'un coup.
 const ATLAS_SPOTS = [
-  ['crane', 'Crâne', [352, 80], 'l', 80], ['face', 'Face', [380, 190], 'l', 200], ['cou', 'Cou', [372, 292], 'l', 310], ['epaule', 'Épaule', [196, 380], 'l', 420],
-  ['thorax', 'Thorax', [300, 500], 'l', 530], ['coude', 'Coude', [128, 680], 'l', 650], ['main', 'Main', [72, 960], 'l', 960],
-  ['rachis', 'Rachis', [380, 640], 'r', 560], ['abdomen', 'Abdomen', [440, 720], 'r', 690], ['pelvis', 'Pelvis', [468, 830], 'r', 820], ['hanche', 'Hanche', [528, 990], 'r', 960],
-  ['genou', 'Genou', [462, 1400], 'r', 1390], ['pied', 'Pied', [478, 1860], 'r', 1880],
+  ['epaule', 'Épaule', [196, 380], 'l', 380], ['coude', 'Coude', [128, 680], 'l', 680], ['main', 'Main', [72, 960], 'l', 960],
+  ['hanche', 'Hanche', [528, 990], 'r', 990], ['genou', 'Genou', [462, 1400], 'r', 1400], ['pied', 'Pied', [478, 1860], 'r', 1860],
 ];
 let atlasRegion = null;
 const atlasUrl = e => `atlas/${e[0]}.pdf`;
@@ -783,9 +781,8 @@ function renderAtlas() {
     view.innerHTML = `
       <p class="page-lead">${ATLAS.length} sujets</p>
       ${bodyMenu(ATLAS_SPOTS.map(([key, label, at, side, y]) => ({ key, label, at, side, y })))}
-      <button type="button" class="chip-link" id="atlas-general">Anatomie générale</button>`;
+      <p class="credit">Membres supérieur et inférieur.</p>`;
     bindBodyMenu(key => { atlasRegion = key; render(); scrollTo(0, 0); });
-    $('#atlas-general').addEventListener('click', () => { atlasRegion = 'general'; render(); scrollTo(0, 0); });
     return;
   }
   const sujets = ATLAS.filter(e => e[2] === atlasRegion);
@@ -850,7 +847,7 @@ async function openAtlas(entree) {
   try {
     const pdfjs = await chargePdfjs();
     zone.innerHTML = '';
-    const largeur = Math.min(2200, Math.round(innerWidth * (devicePixelRatio || 1) * 2));
+    const largeur = Math.min(1600, Math.round(innerWidth * (devicePixelRatio || 1) * 1.5));
     {
       const reponse = await fetch(atlasUrl(entree));
       if (!reponse.ok) throw new Error('absent');
