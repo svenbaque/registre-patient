@@ -1,5 +1,4 @@
-// Atlas d’anatomie : table des matières seulement (titres et pages). Les PDF du livre, protégés, ne sont pas publiés :
-// ils sont importés sur l’appareil depuis le dossier privé et rangés dans IndexedDB, comme les radios.
+// Atlas d’anatomie : livre écrit par Sven, publié avec l’appli (PDF dans atlas/<page>.pdf).
 // [première page, titre, région, sous-partie] ; chaque sujet = une page de texte et sa planche.
 const ATLAS_REGIONS = [["general", "Anatomie générale"], ["crane", "Crâne et encéphale"], ["face", "Face et organes des sens"], ["cou", "Cou"], ["rachis", "Rachis et moelle spinale"], ["thorax", "Thorax"], ["abdomen", "Abdomen"], ["pelvis", "Pelvis"], ["epaule", "Épaule et bras"], ["coude", "Coude et avant-bras"], ["main", "Poignet et main"], ["hanche", "Hanche et cuisse"], ["genou", "Genou et jambe"], ["pied", "Cheville et pied"]];
 const ATLAS = [

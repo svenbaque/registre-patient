@@ -600,8 +600,8 @@ details.classif dl { padding: 0 16px 6px; }
 
 /* Atlas d'anatomie */
 .atlas-import { cursor: pointer; text-align: center; }
-.card.atlas-item { opacity: .5; }
-.card.atlas-item.ready { opacity: 1; cursor: pointer; }
+.card.atlas-item { cursor: pointer; }
+.hors-ligne { color: var(--brand); }
 .pdf-viewer { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--bg); }
 .pdf-viewer header { display: flex; align-items: center; gap: 10px; padding: calc(env(safe-area-inset-top) + 8px) 14px 8px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); }
 .pdf-viewer header .back-link { margin: 0; flex-shrink: 0; }

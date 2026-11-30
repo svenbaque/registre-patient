@@ -393,7 +393,7 @@ function renderPatientList() {
         ${p.note ? stars(p.note) : ''}
       </div>
       ${opsOf(p).map(o => `<div class="card-op">${esc(o.operation)}</div>`).join('')}
-      <div class="card-date">${esc(frDate(p.date))}</div>
+      <div class="card-date">${esc(frDate(p.date))}${p.cote ? ` · côté ${p.cote === 'G' ? 'gauche' : 'droit'}` : ''}</div>
       ${opsOf(p).some(o => o.commentaire) ? `<p class="card-comment">${esc(opsOf(p).map(o => o.commentaire).filter(Boolean).join(' · '))}</p>` : ''}
       ${p.radios?.length ? `<button type="button" class="open-radios" data-radios="${esc(p.id)}">🩻 Voir ${p.radios.length > 1 ? `les ${p.radios.length} radios` : 'la radio'}</button>` : ''}
     </li>`).join('');
@@ -415,7 +415,7 @@ function openPatientForm(id) {
   let radioIds = [...(p.radios || [])];
   const addedIds = []; // radios ajoutées dans cette fenêtre : à effacer si on annule
   // Opérations déjà saisies pour d'autres patients, les plus fréquentes d'abord.
-  const suggestions = operationsStats().map(o => o.label);
+  const suggestions = [...new Set([...operationsStats().map(o => o.label), ...FICHES_TRAUMA.map(x => x.titre)])];
 
   openSheet(`
     <h2>${existing ? 'Modifier le patient' : 'Nouveau patient'}</h2>
@@ -424,6 +424,12 @@ function openPatientForm(id) {
         <div class="segmented">
           <label><input type="radio" name="role" value="operateur"${isAide(p) ? '' : ' checked'}><span>Opérateur</span></label>
           <label class="aide"><input type="radio" name="role" value="aide"${isAide(p) ? ' checked' : ''}><span>Aide</span></label>
+        </div>
+      </div>
+      <div class="field">Côté opéré
+        <div class="segmented">
+          <label><input type="radio" name="cote" value="G"${p.cote === 'G' ? ' checked' : ''}><span>Gauche</span></label>
+          <label><input type="radio" name="cote" value="D"${p.cote === 'D' ? ' checked' : ''}><span>Droite</span></label>
         </div>
       </div>
       <label class="btn ghost file scan-btn"><span id="scan-label">Scanner une étiquette</span><input type="file" id="scan-input" accept="image/*" capture="environment" hidden></label>
@@ -582,7 +588,7 @@ function openPatientForm(id) {
       .map(block => ({ operation: $('.op-input', block).value.trim(), commentaire: $('.op-comment', block).value.trim() }))
       .filter(o => o.operation);
     const values = {
-      nom: f.get('nom').trim(), prenom: f.get('prenom').trim(), age: f.get('age') ? Number(f.get('age')) : '', operation: ops[0].operation, role: f.get('role') === 'aide' ? 'aide' : 'operateur',
+      nom: f.get('nom').trim(), prenom: f.get('prenom').trim(), age: f.get('age') ? Number(f.get('age')) : '', operation: ops[0].operation, role: f.get('role') === 'aide' ? 'aide' : 'operateur', cote: ['G', 'D'].includes(f.get('cote')) ? f.get('cote') : '',
       date: f.get('date') || today(), note, commentaire: ops[0].commentaire, autres: ops.slice(1), radios: radioIds,
     };
     [...(p.radios || []), ...addedIds].filter(rid => !radioIds.includes(rid)).forEach(rid => radios.remove(rid));
@@ -757,10 +763,10 @@ function renderClassif() {
   $('#bm-back').addEventListener('click', () => { classifRegion = null; render(); });
 }
 
-/* ---------- Atlas d'anatomie (PDF du livre, importés sur l'appareil) ---------- */
+/* ---------- Atlas d'anatomie (livre de Sven, publié avec l'appli) ---------- */
 
-// Le catalogue (atlas.js) ne contient que la table des matières. Les PDF sont importés depuis le dossier privé
-// (un fichier par sujet, nommé « page - titre.pdf », ou les fichiers d'origine du livre) et rangés dans IndexedDB.
+// Catalogue dans atlas.js ; chaque sujet est un PDF (page de texte + planche) dans atlas/<page>.pdf.
+// Un PDF ouvert une fois reste disponible hors connexion (copie du service worker) ; une région peut être enregistrée d'un coup.
 const ATLAS_SPOTS = [
   ['crane', 'Crâne', [352, 80], 'l', 80], ['face', 'Face', [380, 190], 'l', 200], ['cou', 'Cou', [372, 292], 'l', 310], ['epaule', 'Épaule', [196, 380], 'l', 420],
   ['thorax', 'Thorax', [300, 500], 'l', 530], ['coude', 'Coude', [128, 680], 'l', 650], ['main', 'Main', [72, 960], 'l', 960],
@@ -768,68 +774,48 @@ const ATLAS_SPOTS = [
   ['genou', 'Genou', [462, 1400], 'r', 1390], ['pied', 'Pied', [478, 1860], 'r', 1880],
 ];
 let atlasRegion = null;
-let atlasKeys = null; // pages importées (clés IndexedDB), chargées à la première ouverture de l'onglet
-const atlasStore = {
-  keys() { return radios.run('readonly', s => s.getAllKeys(), 'atlas'); },
-  get(k) { return radios.run('readonly', s => s.get(k), 'atlas'); },
-  put(k, blob) { return radios.run('readwrite', s => s.put(blob, k), 'atlas'); },
-  clear() { return radios.run('readwrite', s => s.clear(), 'atlas'); },
-};
-const atlasPages = e => [e[0], e[0] + 1].filter(p => atlasKeys?.has(p));
-const atlasDispo = e => atlasPages(e).length > 0;
+const atlasUrl = e => `atlas/${e[0]}.pdf`;
+const enCache = async e => !!(await caches?.match(atlasUrl(e), { ignoreSearch: true }).catch(() => null));
 
 function renderAtlas() {
-  if (!atlasKeys) {
-    view.innerHTML = '<p class="page-lead">Chargement…</p>';
-    atlasStore.keys().then(k => { atlasKeys = new Set(k.map(Number)); render(); }).catch(() => { atlasKeys = new Set(); render(); });
-    return;
-  }
-  const importBtn = `<label class="chip-link atlas-import">${atlasKeys.size ? 'Ajouter des PDF' : 'Importer les PDF du livre'}<input type="file" id="atlas-input" accept="application/pdf,.pdf" multiple hidden></label>`;
   const region = ATLAS_REGIONS.find(([k]) => k === atlasRegion);
   if (!region) {
-    const dispo = ATLAS.filter(atlasDispo).length;
     view.innerHTML = `
-      <p class="page-lead">${ATLAS.length} sujets${atlasKeys.size ? ` · ${dispo} sur cet appareil` : ''}</p>
+      <p class="page-lead">${ATLAS.length} sujets</p>
       ${bodyMenu(ATLAS_SPOTS.map(([key, label, at, side, y]) => ({ key, label, at, side, y })))}
-      <button type="button" class="chip-link" id="atlas-general">Anatomie générale</button>
-      ${importBtn}
-      <p class="credit">Les PDF restent sur cet appareil ; ils ne sont jamais envoyés en ligne.</p>`;
+      <button type="button" class="chip-link" id="atlas-general">Anatomie générale</button>`;
     bindBodyMenu(key => { atlasRegion = key; render(); scrollTo(0, 0); });
     $('#atlas-general').addEventListener('click', () => { atlasRegion = 'general'; render(); scrollTo(0, 0); });
-  } else {
-    const sujets = ATLAS.filter(e => e[2] === atlasRegion);
-    const groupes = [...new Set(sujets.map(e => e[3]))];
-    view.innerHTML = `
-      ${backRow('Squelette', region[1])}
-      ${groupes.map(g => `${g ? `<h2 class="section">${esc(g)}</h2>` : ''}
-        <ul class="list">${sujets.filter(e => e[3] === g).map(e => `
-          <li class="card atlas-item${atlasDispo(e) ? ' ready' : ''}" data-page="${e[0]}">
-            <div class="card-head"><strong>${esc(e[1])}</strong>${atlasDispo(e) ? '<span class="chevron">›</span>' : ''}</div>
-            <div class="card-date">p. ${e[0]}–${e[0] + 1}${atlasDispo(e) ? '' : ' · PDF non importé'}</div>
-          </li>`).join('')}</ul>`).join('')}
-      ${importBtn}`;
-    $('#bm-back').addEventListener('click', () => { atlasRegion = null; render(); });
-    view.querySelectorAll('.atlas-item.ready').forEach(li => li.addEventListener('click', () => openAtlas(ATLAS.find(e => e[0] === Number(li.dataset.page)))));
+    return;
   }
-  $('#atlas-input').addEventListener('change', importAtlas);
-}
-
-// Import : chaque fichier est rattaché à sa page par le numéro au début de son nom (« 560 - L’articulation du genou (1).pdf »).
-async function importAtlas(e) {
-  const files = [...e.target.files];
-  if (!files.length) return;
-  const pages = new Set(ATLAS.flatMap(x => [x[0], x[0] + 1]));
-  let n = 0, ignores = 0;
-  toast(`Import de ${plural(files.length, 'fichier')}…`);
-  try { await navigator.storage?.persist?.(); } catch (err) { /* stockage non persistant : sans conséquence immédiate */ }
-  for (const file of files) {
-    const m = file.name.match(/^\s*(\d+)/);
-    const page = m ? Number(m[1]) : NaN;
-    if (!pages.has(page)) { ignores++; continue; }
-    try { await atlasStore.put(page, file); atlasKeys.add(page); n++; } catch (err) { alert('Mémoire de l’appareil insuffisante : importez les régions une par une.'); break; }
-  }
-  toast(`${plural(n, 'PDF importé')}${ignores ? ` · ${ignores} ignoré${ignores > 1 ? 's' : ''} (pages blanches, titres)` : ''}`);
-  render();
+  const sujets = ATLAS.filter(e => e[2] === atlasRegion);
+  const groupes = [...new Set(sujets.map(e => e[3]))];
+  view.innerHTML = `
+    ${backRow('Squelette', region[1])}
+    ${groupes.map(g => `${g ? `<h2 class="section">${esc(g)}</h2>` : ''}
+      <ul class="list">${sujets.filter(e => e[3] === g).map(e => `
+        <li class="card atlas-item" data-page="${e[0]}">
+          <div class="card-head"><strong>${esc(e[1])}</strong><span class="chevron">›</span></div>
+          <div class="card-date">p. ${e[0]}–${e[0] + 1}<span class="hors-ligne" hidden> · hors connexion</span></div>
+        </li>`).join('')}</ul>`).join('')}
+    <button type="button" class="chip-link" id="atlas-offline">Garder cette région hors connexion</button>`;
+  $('#bm-back').addEventListener('click', () => { atlasRegion = null; render(); });
+  view.querySelectorAll('.atlas-item').forEach(li => {
+    const e = ATLAS.find(x => x[0] === Number(li.dataset.page));
+    li.addEventListener('click', () => openAtlas(e));
+    enCache(e).then(ok => { if (ok) $('.hors-ligne', li).hidden = false; });
+  });
+  $('#atlas-offline').addEventListener('click', async ev => {
+    const bouton = ev.currentTarget;
+    bouton.disabled = true;
+    let n = 0;
+    for (const e of sujets) {
+      bouton.textContent = `Enregistrement… ${++n} / ${sujets.length}`;
+      try { await fetch(atlasUrl(e)); } catch (err) { toast('Pas de connexion : enregistrement interrompu'); break; }
+    }
+    try { await navigator.storage?.persist?.(); } catch (err) { /* sans conséquence */ }
+    render();
+  });
 }
 
 // Lecteur : les pages sont dessinées par pdf.js (chargé à la première ouverture), empilées ; double toucher pour zoomer.
@@ -865,9 +851,10 @@ async function openAtlas(entree) {
     const pdfjs = await chargePdfjs();
     zone.innerHTML = '';
     const largeur = Math.min(2200, Math.round(innerWidth * (devicePixelRatio || 1) * 2));
-    for (const p of atlasPages(entree)) {
-      const blob = await atlasStore.get(p);
-      const doc = await pdfjs.getDocument({ data: await blob.arrayBuffer() }).promise;
+    {
+      const reponse = await fetch(atlasUrl(entree));
+      if (!reponse.ok) throw new Error('absent');
+      const doc = await pdfjs.getDocument({ data: await reponse.arrayBuffer() }).promise;
       for (let i = 1; i <= doc.numPages; i++) {
         const page = await doc.getPage(i);
         const base = page.getViewport({ scale: 1 });
@@ -885,7 +872,7 @@ async function openAtlas(entree) {
     }
     zone.insertAdjacentHTML('beforeend', '<p class="credit">Double-touchez pour zoomer.</p>');
   } catch (err) {
-    zone.innerHTML = '<p class="empty">Ce PDF n’a pas pu être ouvert.</p>';
+    zone.innerHTML = '<p class="empty">Ce sujet n’a pas pu être ouvert. Sans connexion, seuls les sujets déjà consultés (ou enregistrés hors connexion) sont disponibles.</p>';
   }
 }
 
@@ -907,12 +894,47 @@ addEventListener('message', e => {
 
 /* ---------- Fiches ---------- */
 
+// Onglet Fiches : squelette (fiches de traumatologie par zone), puis liste par fracture ; « Mes fiches » regroupe les fiches personnelles.
+let fichesZone = null;
+const ZONE_TITRES = { general: 'Général', ...Object.fromEntries(CLASSIFICATIONS.map(([k, titre]) => [k, titre])) };
 function renderFiches() {
-  const fiches = allFiches();
+  if (fichesZone === 'perso') return renderMesFiches();
+  const ops = operationsStats(store.data.patients.filter(p => !isAide(p)));
+  const fait = f => ops.find(o => key(o.label) === key(f.titre))?.count || 0;
+  if (!fichesZone) {
+    const perso = allFiches().filter(f => !f.os).length;
+    view.innerHTML = `
+      <p class="page-lead">${FICHES_TRAUMA.length} fiches de traumatologie</p>
+      ${bodyMenu(CLASSIF_SPOTS.map(([key, label, at, side, y]) => ({ key, label, at, side, y })))}
+      <button type="button" class="chip-link" id="zone-general">Fractures ouvertes, ablation de matériel</button>
+      <button type="button" class="chip-link" id="zone-perso">Mes fiches${perso ? ` (${perso})` : ''}</button>
+      <p class="credit">Fiches rédigées d’après les principes de l’AO Surgery Reference ; à adapter aux habitudes du service.</p>`;
+    bindBodyMenu(k => { fichesZone = k; render(); scrollTo(0, 0); });
+    $('#zone-general').addEventListener('click', () => { fichesZone = 'general'; render(); scrollTo(0, 0); });
+    $('#zone-perso').addEventListener('click', () => { fichesZone = 'perso'; render(); scrollTo(0, 0); });
+    return;
+  }
+  const fiches = allFiches().filter(f => f.os === fichesZone);
+  const fractures = [...new Set(fiches.map(f => f.fracture))];
+  view.innerHTML = `
+    ${backRow('Squelette', ZONE_TITRES[fichesZone] || '')}
+    ${fractures.map(fr => `<h2 class="section">${esc(fr)}</h2>
+      <ul class="list">${fiches.filter(f => f.fracture === fr).map(f => `
+        <li class="card fiche" data-id="${esc(f.id)}">
+          <div class="card-head"><strong>${esc(f.titre)}</strong><span class="chevron">›</span></div>
+          <div class="card-date">${fait(f) ? `Réalisée ${fait(f)} fois` : 'Pas encore réalisée'}</div>
+        </li>`).join('')}</ul>`).join('') || '<p class="empty">Pas encore de fiche pour cette zone.</p>'}`;
+  $('#bm-back').addEventListener('click', () => { fichesZone = null; render(); });
+  view.querySelectorAll('.card.fiche').forEach(c => c.addEventListener('click', () => { openFicheId = c.dataset.id; render(); scrollTo(0, 0); }));
+}
+
+function renderMesFiches() {
+  const fiches = allFiches().filter(f => !f.os);
   const ops = operationsStats(store.data.patients.filter(p => !isAide(p)));
   const opsAide = operationsStats(store.data.patients.filter(isAide));
   const doublons = similarGroups();
   view.innerHTML = `
+    ${backRow('Squelette', 'Mes fiches')}
     ${doublons.length ? `<button type="button" class="dup-banner" id="dup-check"><span><b>${plural(doublons.reduce((n, g) => n + g.length, 0), 'fiche')} en double probable</b><small>Vérifier et fusionner</small></span><span class="chevron">›</span></button>` : ''}
     <ul class="list">${fiches.length ? fiches.map(f => {
       const done = ops.find(o => key(o.label) === key(f.titre))?.count || 0;
@@ -956,6 +978,7 @@ function renderFiches() {
   });
   $('#add-fiche').addEventListener('click', () => openFicheForm());
   $('#dup-check')?.addEventListener('click', openDoublons);
+  $('#bm-back').addEventListener('click', () => { fichesZone = null; render(); });
 }
 
 /* ---------- Fusion de fiches en double ---------- */
