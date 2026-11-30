@@ -76,9 +76,9 @@ const radios = {
   db: null,
   open() {
     if (!this.db) this.db = new Promise((resolve, reject) => {
-      const req = indexedDB.open('registre-operatoire', 2);
+      const req = indexedDB.open('registre-operatoire', 3);
       req.onupgradeneeded = () => {
-        for (const name of ['radios', 'versions']) if (!req.result.objectStoreNames.contains(name)) req.result.createObjectStore(name);
+        for (const name of ['radios', 'versions', 'atlas']) if (!req.result.objectStoreNames.contains(name)) req.result.createObjectStore(name);
       };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
@@ -350,8 +350,8 @@ function render() {
   const n = store.data.patients.length;
   $('#counter').textContent = plural(n, 'patient');
   document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('active', b.dataset.tab === currentTab));
-  $('#title').textContent = { patients: 'Patients', stats: 'Statistiques', fiches: 'Fiches', voies: 'Voies d’abord', classif: 'Classifications' }[currentTab];
-  ({ patients: renderPatients, stats: renderStats, fiches: openFicheId ? renderFiche : renderFiches, voies: renderVoies, classif: renderClassif })[currentTab]();
+  $('#title').textContent = { patients: 'Patients', stats: 'Statistiques', fiches: 'Fiches', voies: 'Voies d’abord', classif: 'Classifications', atlas: 'Atlas' }[currentTab];
+  ({ patients: renderPatients, stats: renderStats, fiches: openFicheId ? renderFiche : renderFiches, voies: renderVoies, classif: renderClassif, atlas: renderAtlas })[currentTab]();
 }
 
 /* ---------- Patients ---------- */
@@ -755,6 +755,138 @@ function renderClassif() {
         ${c.note ? `<p class="classif-note">${esc(c.note)}</p>` : ''}
       </details>`).join('')}</div>`;
   $('#bm-back').addEventListener('click', () => { classifRegion = null; render(); });
+}
+
+/* ---------- Atlas d'anatomie (PDF du livre, importés sur l'appareil) ---------- */
+
+// Le catalogue (atlas.js) ne contient que la table des matières. Les PDF sont importés depuis le dossier privé
+// (un fichier par sujet, nommé « page - titre.pdf », ou les fichiers d'origine du livre) et rangés dans IndexedDB.
+const ATLAS_SPOTS = [
+  ['crane', 'Crâne', [352, 80], 'l', 80], ['face', 'Face', [380, 190], 'l', 200], ['cou', 'Cou', [372, 292], 'l', 310], ['epaule', 'Épaule', [196, 380], 'l', 420],
+  ['thorax', 'Thorax', [300, 500], 'l', 530], ['coude', 'Coude', [128, 680], 'l', 650], ['main', 'Main', [72, 960], 'l', 960],
+  ['rachis', 'Rachis', [380, 640], 'r', 560], ['abdomen', 'Abdomen', [440, 720], 'r', 690], ['pelvis', 'Pelvis', [468, 830], 'r', 820], ['hanche', 'Hanche', [528, 990], 'r', 960],
+  ['genou', 'Genou', [462, 1400], 'r', 1390], ['pied', 'Pied', [478, 1860], 'r', 1880],
+];
+let atlasRegion = null;
+let atlasKeys = null; // pages importées (clés IndexedDB), chargées à la première ouverture de l'onglet
+const atlasStore = {
+  keys() { return radios.run('readonly', s => s.getAllKeys(), 'atlas'); },
+  get(k) { return radios.run('readonly', s => s.get(k), 'atlas'); },
+  put(k, blob) { return radios.run('readwrite', s => s.put(blob, k), 'atlas'); },
+  clear() { return radios.run('readwrite', s => s.clear(), 'atlas'); },
+};
+const atlasPages = e => [e[0], e[0] + 1].filter(p => atlasKeys?.has(p));
+const atlasDispo = e => atlasPages(e).length > 0;
+
+function renderAtlas() {
+  if (!atlasKeys) {
+    view.innerHTML = '<p class="page-lead">Chargement…</p>';
+    atlasStore.keys().then(k => { atlasKeys = new Set(k.map(Number)); render(); }).catch(() => { atlasKeys = new Set(); render(); });
+    return;
+  }
+  const importBtn = `<label class="chip-link atlas-import">${atlasKeys.size ? 'Ajouter des PDF' : 'Importer les PDF du livre'}<input type="file" id="atlas-input" accept="application/pdf,.pdf" multiple hidden></label>`;
+  const region = ATLAS_REGIONS.find(([k]) => k === atlasRegion);
+  if (!region) {
+    const dispo = ATLAS.filter(atlasDispo).length;
+    view.innerHTML = `
+      <p class="page-lead">${ATLAS.length} sujets${atlasKeys.size ? ` · ${dispo} sur cet appareil` : ''}</p>
+      ${bodyMenu(ATLAS_SPOTS.map(([key, label, at, side, y]) => ({ key, label, at, side, y })))}
+      <button type="button" class="chip-link" id="atlas-general">Anatomie générale</button>
+      ${importBtn}
+      <p class="credit">Les PDF restent sur cet appareil ; ils ne sont jamais envoyés en ligne.</p>`;
+    bindBodyMenu(key => { atlasRegion = key; render(); scrollTo(0, 0); });
+    $('#atlas-general').addEventListener('click', () => { atlasRegion = 'general'; render(); scrollTo(0, 0); });
+  } else {
+    const sujets = ATLAS.filter(e => e[2] === atlasRegion);
+    const groupes = [...new Set(sujets.map(e => e[3]))];
+    view.innerHTML = `
+      ${backRow('Squelette', region[1])}
+      ${groupes.map(g => `${g ? `<h2 class="section">${esc(g)}</h2>` : ''}
+        <ul class="list">${sujets.filter(e => e[3] === g).map(e => `
+          <li class="card atlas-item${atlasDispo(e) ? ' ready' : ''}" data-page="${e[0]}">
+            <div class="card-head"><strong>${esc(e[1])}</strong>${atlasDispo(e) ? '<span class="chevron">›</span>' : ''}</div>
+            <div class="card-date">p. ${e[0]}–${e[0] + 1}${atlasDispo(e) ? '' : ' · PDF non importé'}</div>
+          </li>`).join('')}</ul>`).join('')}
+      ${importBtn}`;
+    $('#bm-back').addEventListener('click', () => { atlasRegion = null; render(); });
+    view.querySelectorAll('.atlas-item.ready').forEach(li => li.addEventListener('click', () => openAtlas(ATLAS.find(e => e[0] === Number(li.dataset.page)))));
+  }
+  $('#atlas-input').addEventListener('change', importAtlas);
+}
+
+// Import : chaque fichier est rattaché à sa page par le numéro au début de son nom (« 560 - L’articulation du genou (1).pdf »).
+async function importAtlas(e) {
+  const files = [...e.target.files];
+  if (!files.length) return;
+  const pages = new Set(ATLAS.flatMap(x => [x[0], x[0] + 1]));
+  let n = 0, ignores = 0;
+  toast(`Import de ${plural(files.length, 'fichier')}…`);
+  try { await navigator.storage?.persist?.(); } catch (err) { /* stockage non persistant : sans conséquence immédiate */ }
+  for (const file of files) {
+    const m = file.name.match(/^\s*(\d+)/);
+    const page = m ? Number(m[1]) : NaN;
+    if (!pages.has(page)) { ignores++; continue; }
+    try { await atlasStore.put(page, file); atlasKeys.add(page); n++; } catch (err) { alert('Mémoire de l’appareil insuffisante : importez les régions une par une.'); break; }
+  }
+  toast(`${plural(n, 'PDF importé')}${ignores ? ` · ${ignores} ignoré${ignores > 1 ? 's' : ''} (pages blanches, titres)` : ''}`);
+  render();
+}
+
+// Lecteur : les pages sont dessinées par pdf.js (chargé à la première ouverture), empilées ; double toucher pour zoomer.
+let pdfjsPret = null;
+function chargePdfjs() {
+  pdfjsPret ||= new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdfjs/pdf.min.js';
+    s.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdfjs/pdf.worker.min.js'; resolve(window.pdfjsLib); };
+    s.onerror = reject;
+    document.head.append(s);
+  });
+  return pdfjsPret;
+}
+async function openAtlas(entree) {
+  const lecteur = document.createElement('div');
+  lecteur.className = 'pdf-viewer';
+  lecteur.innerHTML = `<header><button type="button" class="back-link" id="pdf-close"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fermer</button><span>${esc(entree[1])}</span></header>
+    <div class="pdf-pages"><p class="page-lead">Ouverture…</p></div>`;
+  document.body.append(lecteur);
+  document.body.classList.add('no-scroll');
+  const urls = [];
+  const fermer = () => { urls.forEach(u => URL.revokeObjectURL(u)); lecteur.remove(); document.body.classList.remove('no-scroll'); };
+  $('#pdf-close', lecteur).addEventListener('click', fermer);
+  const zone = $('.pdf-pages', lecteur);
+  zone.addEventListener('dblclick', ev => {
+    const avant = zone.classList.contains('zoom');
+    const rx = (ev.clientX + zone.scrollLeft) / zone.scrollWidth, ry = (ev.clientY - zone.getBoundingClientRect().top + zone.scrollTop) / zone.scrollHeight;
+    zone.classList.toggle('zoom');
+    if (!avant) { zone.scrollLeft = rx * zone.scrollWidth - zone.clientWidth / 2; zone.scrollTop = ry * zone.scrollHeight - zone.clientHeight / 2; }
+  });
+  try {
+    const pdfjs = await chargePdfjs();
+    zone.innerHTML = '';
+    const largeur = Math.min(2200, Math.round(innerWidth * (devicePixelRatio || 1) * 2));
+    for (const p of atlasPages(entree)) {
+      const blob = await atlasStore.get(p);
+      const doc = await pdfjs.getDocument({ data: await blob.arrayBuffer() }).promise;
+      for (let i = 1; i <= doc.numPages; i++) {
+        const page = await doc.getPage(i);
+        const base = page.getViewport({ scale: 1 });
+        const vp = page.getViewport({ scale: largeur / base.width });
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(vp.width); canvas.height = Math.round(vp.height);
+        await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+        const url = URL.createObjectURL(await new Promise(r => canvas.toBlob(r, 'image/jpeg', 0.88)));
+        urls.push(url);
+        const img = document.createElement('img');
+        img.src = url; img.alt = `${entree[1]} — page ${i}`;
+        zone.append(img);
+        if (!lecteur.isConnected) return;
+      }
+    }
+    zone.insertAdjacentHTML('beforeend', '<p class="credit">Double-touchez pour zoomer.</p>');
+  } catch (err) {
+    zone.innerHTML = '<p class="empty">Ce PDF n’a pas pu être ouvert.</p>';
+  }
 }
 
 // Visualiseur 3D en plein écran, dans un cadre : il se referme par son bouton retour (message « fermer-3d »).
